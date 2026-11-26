@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "CampusPulse",
+    "slug": "CampusPulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F5FF",
+    "primaryColor": "#7554D6",
+    "splash": {
+      "backgroundColor": "#F7F5FF",
+      "resizeMode": "contain",
+      "image": "./assets/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7F5FF",
+          "image": "./assets/icon.png",
+          "imageWidth": 180
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7554D6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.vedxant.CampusPulse"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3ad0a543-56a9-4221-ba47-e7562a71d771"
+      }
+    }
+  }
+}
