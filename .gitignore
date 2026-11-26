@@ -1,7 +1,8 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# Dependencies
 node_modules/
+jspm_packages/
+web_modules/
 
 # Expo
 .expo/
@@ -9,7 +10,9 @@ dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# Native Android and iOS
+/ios
+/android
 .kotlin/
 *.orig.*
 *.jks
@@ -17,36 +20,59 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+/android/local.properties
+/android/.gradle/
 
 # Metro
 .metro-health-check*
+.metro/
 
-# debug
+# Logs and debugging
+logs/
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+lerna-debug.log
 
 # macOS
 .DS_Store
+
+# Certificates
 *.pem
 
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
-# Environment and secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+.env*.local
 *serviceAccount*.json
 google-services.json
 GoogleService-Info.plist
 
-# Android local files
-/android/local.properties
-/android/.gradle/
+# TypeScript
+*.tsbuildinfo
+
+# Coverage and caches
+coverage/
+.nyc_output/
+.cache/
+.parcel-cache/
+.firebase/
+.npm/
+.eslintcache
+.stylelintcache
+
+# Build outputs
+build/Release
+*.tgz
+
+# Editor and tool caches
+.vscode-test/
+.tern-port
+.pnpm-store/
+.pnp.*
+.turbo/
+.nx/cache/
+.astro/
+.vite/
